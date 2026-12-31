@@ -3,6 +3,8 @@
 Free, ready-to-use game assets: sound effects, VFX textures, skyboxes, parallax backgrounds, PSX-style textures and a UI kit.
 Every file is free for commercial and non-commercial projects under **CC BY 4.0**. Just credit "Aliko Labs (https://aliko-labs.itch.io)".
 
+**Try before you download:** listen, recolour and preview 88 single files in your browser at https://aliko-labs.github.io/free-game-assets/
+
 **Download:** every pack is a ZIP on the [Releases page](../../releases/latest). Each ZIP has a README with engine setup notes (Unity, Godot 4, Unreal, GameMaker or three.js, depending on the pack) and the license text.
 
 These are samplers taken from larger paid packs. The files are identical to the ones in the full packs, so you can test them in your engine first. Disclosure: I make and sell the full packs (links under each sampler).
